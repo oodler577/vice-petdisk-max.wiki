@@ -18,7 +18,8 @@ This is an experimental VICE fork, not an official Bitfixer or VICE distribution
 
 ## Download
 
-- [Releases](https://github.com/oodler577/vice-petdisk-max/releases) — experimental release ZIP and SHA-256 checksum.
+- [0.1.0-beta.1 release](https://github.com/oodler577/vice-petdisk-max/releases/tag/petdisk-max-0.1.0-beta.1) — experimental release notes and SHA-256 checksum.
+- [VICE-PETdisk-MAX-win64.zip](https://github.com/oodler577/vice-petdisk-max/releases/download/petdisk-max-0.1.0-beta.1/VICE-PETdisk-MAX-win64.zip) — portable Windows package.
 - [Verified Windows CI artifact](https://github.com/oodler577/vice-petdisk-max/actions/runs/50261977538/artifacts/17212170867) — exact build, GitHub sign-in required.
 - [Source and build instructions](https://github.com/oodler577/vice-petdisk-max/blob/petdisk-max/README-PETDISK-MAX.md).
 
@@ -33,6 +34,8 @@ The directory should identify **PETDISK MAX V2.0** and **BUILD 2479B4C**. Next:
     RUN
 
 The greeting comes from a live Perl CGI, not a file packaged inside the emulator.
+
+The [PETSGI application development guide](PETSGI-Application-Development) also includes the tested pilot and read-only Santa SQLite application.
 
 [Getting Started](Getting-Started) · [How It Works](How-It-Works) · [PETSGI Application Development](PETSGI-Application-Development) · [Test Evidence and Limitations](Test-Evidence-and-Limitations) · [Building and Releases](Building-and-Releases)
 
