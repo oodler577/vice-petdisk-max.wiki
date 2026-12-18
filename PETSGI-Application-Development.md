@@ -69,3 +69,27 @@ of HTTP GET/STAT: device retries and range reads may repeat.
 
 For agent-assisted development, consult PETSGI's AGENTS.md and its manual
 PODs on keywords, extensibility, deployment and agentic development.
+
+## Christmas music and decorated Good List
+
+PETSGI main commit [997bdfe](https://github.com/oodler577/p5-PETSGI/commit/997bdfe)
+adds twin PETSCII-subset Christmas trees to all Santa views and a generated
+Jingle Bells player. The existing Windows beta needs no update.
+
+- In the device 11 pilot, choose 3 or LOAD"JINGLE",11 / RUN.
+- In Santa on device 9, choose W (Workshop), then J (Play Jingle Bells).
+- R replays when finished; B/left goes back, Q quits and stops audio.
+- Enable the emulator's sound. The real PET VIA/CB2 single-voice sound
+  path produces a simple square wave; the DC VM Linux VICE recording
+  confirmed the expected note fundamentals and silence after completion.
+- The PET renderer now initializes its BASIC variable workspace to the
+  actual end of the delivered page so a larger chained program cannot
+  overwrite itself when allocating variables.
+
+![Jingle Bells in the PET emulator](images/pet-jingle-bells.png)
+
+Try the [pilot browser information page](http://89.40.31.51/cgi-bin/pet40/petdisk-max/pilot.cgi)
+or [Santa browser information page](http://89.40.31.51/cgi-bin/pet40/petdisk-max/santa.cgi)
+for the browser-readable launch instructions. Both preserve the native
+PETdisk MAX GET/length/range protocol. Windows audio playback and physical
+PET hardware remain separate acceptance tests.
