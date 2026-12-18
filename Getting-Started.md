@@ -54,3 +54,12 @@ Repeat with NOW and PCCDEMO. Use extensionless names: the firmware appends .PRG.
 - If the server is unreachable, test the reference server using BITFIXER-FIRMWARE.bat. It is an independent public endpoint; it can change or go offline.
 - If an application page cannot fit in the real PET's memory, reduce the generated PRG size. The host's transfer cap does not increase PET memory.
 - Keep the protocol-only fallback separate from firmware-backed test evidence.
+
+## Writable Santa beta.2 (experimental)
+
+Follow the [Windows build and release progress](https://github.com/oodler577/vice-petdisk-max/actions/runs/50356160657).
+When released, download beta.2 from Releases, extract everything, and run
+PETSGI-SANTA-WRITE.bat. It uses PETDISK-WRITE.CFG and opts in to writes on
+unit 9 only. At READY, LOAD"SANTA",9 and RUN. A adds, E edits, C checks.
+The ordinary PETSGI-FIRMWARE.bat remains read-only.
+See [PET application walkthrough](https://github.com/oodler577/p5-PETSGI/wiki/PET-Applications#writable-santa-beta-separate-from-the-read-only-edition).

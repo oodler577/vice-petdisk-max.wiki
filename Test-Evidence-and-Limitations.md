@@ -14,10 +14,20 @@
 
 ## Not implemented/verified
 
-Only read-only LOAD for directories and standalone PRGs is implemented for the original firmware-backed VICE path. SAVE, OPEN/PRINT# writes, command channel, remote D64 mounting, SD-card hardware, physical Wi-Fi, actual ESP32 binary execution, electrical timing, TLS, and physical PET hardware parity are outside this release. This is a native firmware source port with bounded host adapters.
+The standard launcher remains read-only LOAD. In the separate beta.2 branch, opted-in sequential OPEN/PRINT#/CLOSE writes are implemented. SAVE, general OPEN reads, command-channel writes, remote D64 mounting, SD-card hardware, physical Wi-Fi, actual ESP32 binary execution, electrical timing, TLS, and physical PET hardware parity are outside this release. This is a native firmware source port with bounded host adapters.
 
 For writing applications, preserve original firmware protocol semantics, implement put/write handling explicitly with a deterministic fixture, confirm against the real PETdisk MAX when hardware is functional, and distinguish actual tests from desired compatibility. Do not confuse a host-to-CGI HTTP test with hardware operation.
 
 ## Logs and tests
 
 The package contains BUILD.txt (source commit), SHA256SUMS.txt, and the startup batch files. The firmware launchers create diagnostic log files. The repository includes ci/test-petdisk-firmware.py and ci/petdisk-fw-probe.cpp, plus evidence screenshots. DC VM working directory /root/projects/vice-petdisk-max; evidence log directory /tmp/petdisk-proof. See the handoff document in the repository.
+
+## Write beta.2 evidence
+
+Linux firmware fixture: exact one-, 512-, and 1,305-byte base64 PUT writes,
+CREATE then APPEND, and rejected writes. Actual PET BASIC 4.0 ROM:
+OPEN/PRINT#/CLOSE delivered exact payload with opt-in and no PUT without it.
+PET Santa isolated CGI/SQLite: native add, two independent confirmed checks,
+edit, clearing second toy and check reset; all four submissions returned
+HTTP 200 and fresh receipt PRGs. PETSGI 946 regression tests passed.
+Physical hardware and interactive Windows verification remain untested.
